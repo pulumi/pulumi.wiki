@@ -1,5 +1,3 @@
-# Providers
-
 Lumi can be used to manage and automate a wide variety of hosted and on-premise infrastructure providers.  These providers are supported in Lumi via a Lumipack which describes the set of Resources that can be managed by that provider.
 
 These provider packages can be authored independently of the core Lumi project and hosted in the Lumi package manager. However, we will manage the development of the most heavily used providers as part of the Lumi project.  We fully expect open source contributions to these providers to be a key part of their development and evolution.
