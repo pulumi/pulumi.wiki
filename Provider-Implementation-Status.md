@@ -37,7 +37,7 @@ The AWS provider is both the largest and also expected to be the most heavily us
 | AWS      | ElasticBeanstalk       | ApplicationVersion            | Yes         | 0.2              | 1        |
 | AWS      | ElasticBeanstalk       | Environment                   | Yes         | 0.2              | 1        |
 | AWS      | Lambda                 | Function                      | Yes         | 0.2              | 1        |
-| AWS      | Lambda                 | Permission                    | In Progress | 0.3              | 1        |
+| AWS      | Lambda                 | Permission                    | No          | 0.3              | 1        |
 | AWS      | ApplicationAutoScaling | ScalableTarget                | No          | 0.5              | 2        |
 | AWS      | ApplicationAutoScaling | ScalingPolicy                 | No          | 0.5              | 2        |
 | AWS      | AutoScaling            | AutoScalingGroup              | No          | 0.5              | 2        |
