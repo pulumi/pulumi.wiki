@@ -1,1 +1,1 @@
-Welcome to the lumi wiki!
+Welcome to the wiki!
