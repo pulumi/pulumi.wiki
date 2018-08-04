@@ -4,6 +4,6 @@ If you're looking to download and use Pulumi, please head on over to [https://pu
 
 If you'd like to contribute, please check out [CONTRIBUTING.md](https://github.com/pulumi/pulumi/blob/master/CONTRIBUTING.md).
 
-And in either case, we'd love to hear from you in our [Community Slack](https://slack.pulumi.com).
+And in either case, we'd love to hear from you in our [Community Slack](https://slack.pulumi.io).
 
 Happy hacking the cloud!
