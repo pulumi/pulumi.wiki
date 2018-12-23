@@ -14,12 +14,13 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 ### M20 (December 2018)
 
 - [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
-- [ ] [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
+- [ ] [`--json` support for CLI commands](https://github.com/pulumi/pulumi/issues/496)
 - [ ] BitBucket login
 - [ ] Pulumi service webhooks
-- [ ] Enterprise on-premise installer
 
 ### Future
+- [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
+- Support S3, Azure Blob state backends
 - Support .NET and Java
 - Support for native test frameworks
 - Analyzers and Query model
@@ -27,3 +28,4 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - High level libraries (like `awsinfra`) for Azure, GCP and Kubernetes
 - Alicloud (and additional new cloud providers)
 - Lifecycle hooks and enhanced workflow integration
+- Enterprise on-premise installer
