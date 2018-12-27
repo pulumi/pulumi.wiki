@@ -11,7 +11,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [`awsinfra` support for ECS Services](https://github.com/pulumi/pulumi-aws-infra/issues/53)
 - [x] GitLab login
 
-### M20 (December 2018)
+### M20 (January 2019)
 
 - [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
 - [ ] [`--json` support for CLI commands](https://github.com/pulumi/pulumi/issues/496)
