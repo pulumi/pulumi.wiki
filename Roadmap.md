@@ -15,6 +15,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 
 - [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
 - [ ] [`--json` support for CLI commands](https://github.com/pulumi/pulumi/issues/496)
+- [ ] API documentation enhancements ([examples](https://github.com/pulumi/pulumi-terraform/issues/306), [Python support](https://github.com/pulumi/docs/issues/630))
 - [ ] BitBucket login
 - [ ] Pulumi service webhooks
 
