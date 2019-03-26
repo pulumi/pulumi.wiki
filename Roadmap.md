@@ -13,23 +13,38 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [`awsinfra` support for ECS Services](https://github.com/pulumi/pulumi-aws-infra/issues/53)
 - [x] GitLab login
 
-### M20 (January 2019)
+### M20 (February 2019)
+
+- [x] [`--json` support for CLI commands](https://github.com/pulumi/pulumi/issues/496)
+- [x] API documentation enhancements ([examples](https://github.com/pulumi/pulumi-terraform/issues/306), [Python support](https://github.com/pulumi/docs/issues/630))
+- [x] BitBucket login
+- [x] Pulumi service webhooks
+- [x] Broad improvements for Python support in Pulumi
+
+### M21 (March 2019)
+
+- [x] Email login
+- [x] [`pulumi stack rename` to rename a stack](https://github.com/pulumi/pulumi/issues/2402)
+- [x] [Add a CloudFlare provider](https://github.com/pulumi/pulumi-cloudflare)
+- [x] [Support `deleteBeforeReplace` on resources](https://github.com/pulumi/pulumi/issues/1620)
+- [x] [Make `Output` easier to use in common cases](https://github.com/pulumi/pulumi/issues/2206)
+
+### M22 (April 2019)
 
 - [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
-- [ ] [`--json` support for CLI commands](https://github.com/pulumi/pulumi/issues/496)
-- [ ] API documentation enhancements ([examples](https://github.com/pulumi/pulumi-terraform/issues/306), [Python support](https://github.com/pulumi/docs/issues/630))
-- [ ] BitBucket login
-- [ ] Pulumi service webhooks
+- [ ] [Support S3, Azure Blob state backends](https://github.com/pulumi/pulumi/pull/2455)
+- [ ] [Query model](https://github.com/pulumi/pulumi/issues/30)
+- [ ] One new cloud provider
+- [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
 
 ### Future
+- [Support for native test frameworks](https://github.com/pulumi/pulumi/issues/2287)
 - [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
-- Support S3, Azure Blob state backends
 - Support .NET and Java
-- Support for native test frameworks
-- Analyzers and Query model
-- Overhaul `cloud` for true cross-cloud infrastructure definition
-- High level libraries (like `awsinfra`) for Azure, GCP and Kubernetes
+- Analyzers and Gated Deployments
+- High level libraries (like `awsx`) for Azure and GCP
 - Alicloud (and additional new cloud providers)
 - Lifecycle hooks and enhanced workflow integration
 - Enterprise on-premise installer
+- Overhaul `cloud` for true cross-cloud infrastructure definition
 - Pulumi 1.0
