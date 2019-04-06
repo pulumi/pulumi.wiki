@@ -31,6 +31,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 
 ### M22 (April 2019)
 
+- [x] [Simple Google Cloud Functions event handlers](https://github.com/pulumi/pulumi-gcp/pull/121)
 - [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
 - [ ] [Support S3, Azure Blob state backends](https://github.com/pulumi/pulumi/pull/2455)
 - [ ] [Query model](https://github.com/pulumi/pulumi/issues/30)
