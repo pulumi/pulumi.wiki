@@ -41,7 +41,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 ### Future
 - [Support for native test frameworks](https://github.com/pulumi/pulumi/issues/2287)
 - [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
-- [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/127)
+- [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 - Support .NET and Java
 - Analyzers and Gated Deployments
 - High level libraries (like `awsx`) for Azure and GCP
