@@ -32,20 +32,38 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 ### M22 (April 2019)
 
 - [x] [Simple Google Cloud Functions event handlers](https://github.com/pulumi/pulumi-gcp/pull/121)
-- [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
-- [ ] [Support S3, Azure Blob state backends](https://github.com/pulumi/pulumi/pull/2455)
-- [ ] [Query model](https://github.com/pulumi/pulumi/issues/30)
-- [ ] One new cloud provider
-- [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
+- [x] [Support S3, Azure Blob state backends](https://github.com/pulumi/pulumi/pull/2455)
+- [x] [Add a Linode provider](https://github.com/pulumi/pulumi-linode)
+- [x] [Add a AzureAD provider](https://github.com/pulumi/pulumi-azuread)
+- [x] [Add a NewRelic provider](https://github.com/pulumi/pulumi-newrelic)
+- [x] [Enhanced API Gateway support in `awsx`](https://blog.pulumi.com/protecting-your-apis-with-lambda-authorizers-and-pulumi)
+- [x] Full Python support in `pulumi-kubernetes`
 
-### Future
-- [Support for native test frameworks](https://github.com/pulumi/pulumi/issues/2287)
+### M23 (May 2019)
+- [x] [Add a MySQL provider](https://github.com/pulumi/pulumi-mysql)
+- [x] [Add serverless support for Azure](https://blog.pulumi.com/serverless-as-simple-callbacks-with-pulumi-and-azure-functions)
+- [x] [Azure DevOps Pipeline Task](https://blog.pulumi.com/ci/cd-made-easy-with-pulumi-and-azure-pipelines)
+- [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
+- [ ] [`pulumi query`](https://github.com/pulumi/pulumi/issues/2601)
+- [ ] [Resource renaming](https://github.com/pulumi/pulumi/issues/458)
+- [ ] Terraform Remote State Reference
+- [ ] SCIM support in Pulumi Console SSO
+
+### M24 (June 2019)
+- [ ] [Resource import/adoption](https://github.com/pulumi/pulumi/issues/1662)
+
+### Q3 (July-September 2019)
+- [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
+- [ ] Gated Deployments
+- [ ] [Support for native test frameworks](https://github.com/pulumi/pulumi/issues/2287)
+
+### Backlog
 - [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
 - [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
+- [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
+- Complete support for Go
 - Support .NET and Java
-- Analyzers and Gated Deployments
 - High level libraries (like `awsx`) for Azure and GCP
-- Alicloud (and additional new cloud providers)
 - Lifecycle hooks and enhanced workflow integration
 - Enterprise on-premise installer
 - Overhaul `cloud` for true cross-cloud infrastructure definition
