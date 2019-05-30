@@ -43,10 +43,10 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [Add a MySQL provider](https://github.com/pulumi/pulumi-mysql)
 - [x] [Add serverless support for Azure](https://blog.pulumi.com/serverless-as-simple-callbacks-with-pulumi-and-azure-functions)
 - [x] [Azure DevOps Pipeline Task](https://blog.pulumi.com/ci/cd-made-easy-with-pulumi-and-azure-pipelines)
-- [ ] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
+- [x] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
 - [ ] [`pulumi query`](https://github.com/pulumi/pulumi/issues/2601)
 - [ ] [Resource renaming](https://github.com/pulumi/pulumi/issues/458)
-- [ ] Terraform Remote State Reference
+- [x] Terraform Remote State Reference
 - [ ] SCIM support in Pulumi Console SSO
 
 ### M24 (June 2019)
