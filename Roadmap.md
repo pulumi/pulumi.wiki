@@ -70,6 +70,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 ### Q4 (October-December 2019)
 - [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
 - [ ] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
+- [ ] Pulumi 1.1
 
 ### Backlog
 - [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
