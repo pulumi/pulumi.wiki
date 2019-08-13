@@ -1,8 +1,8 @@
-The Pulumi project share an overall roadmap that is tracked across projects via milestone tags on issues in each `pulumi` repository.
+The Pulumi project shares an overall roadmap that is tracked across projects via milestone tags on issues in each `pulumi` repository.
 
 The next few milestones are generally well-understood, with future areas of investment not (yet) assigned a concrete timeframe.  Feedback on roadmap items is warmly encouraged - via either :thumbsup: on roadmap issues or via additional details/use-cases that should be considered in prioritizing investments.  Contributions of PRs to address future roadmap items is even more warmly encouraged!
 
-All Pulumi projects version using Semantic Versioning.  All projects are currently pre-1.0, though the engine, CLI, service, and AWS/Azure/Kubernetes/GCP providers are all stable and used in production by many organizations.
+All Pulumi projects version using Semantic Versioning.  All projects are currently pre-1.0.  The engine, CLI, service, and AWS/Azure/Kubernetes/GCP providers are all working toward a "1.0" release and are stable and used in production by many organizations.
 
 For questions on the roadmap overall or on individual roadmap items or issues - please reach out on the issues or in the [Pulumi Community Slack](https://slack.pulumi.io/).
 
@@ -44,18 +44,32 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [Add serverless support for Azure](https://blog.pulumi.com/serverless-as-simple-callbacks-with-pulumi-and-azure-functions)
 - [x] [Azure DevOps Pipeline Task](https://blog.pulumi.com/ci/cd-made-easy-with-pulumi-and-azure-pipelines)
 - [x] [Enhanced secrets and checkpoint encryption](https://github.com/pulumi/pulumi/issues/1867)
-- [ ] [`pulumi query`](https://github.com/pulumi/pulumi/issues/2601)
-- [ ] [Resource renaming](https://github.com/pulumi/pulumi/issues/458)
 - [x] Terraform Remote State Reference
-- [ ] SCIM support in Pulumi Console SSO
+- [x] SCIM support in Pulumi Console SSO
 
 ### M24 (June 2019)
-- [ ] [Resource import/adoption](https://github.com/pulumi/pulumi/issues/1662)
+- [x] [Resource renaming](https://github.com/pulumi/pulumi/issues/458)
+- [x] [Custom Timeouts](https://github.com/pulumi/pulumi/issues/2655)
+- [x] On-premises support for Pulumi Enterprise
 
-### Q3 (July-September 2019)
-- [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
+### M25 (July 2019)
+- [x] [Resource import/adoption](https://github.com/pulumi/pulumi/issues/1662)
+- [x] [Unit testing](https://www.pulumi.com/blog/unit-testing-infrastructure-in-nodejs-and-mocha/)
+- [x] [Python Dynamic Provider](https://github.com/pulumi/pulumi/issues/2902)
+- [x] [Cloud-backed secrets (AWS KMS, Azyre KeyVault, Google Cloud KMS, HashiCorp Vault)](https://github.com/pulumi/pulumi/pull/2994)
+
+### M26 (August 2019)
+- [x] Synchronous `.get`
+- [ ] Python SDK partiy
+- [ ] Improved API docs
+
+### M27 (September 2019)
+- [ ] Pulumi 1.0
 - [ ] Gated Deployments
-- [ ] [Support for native test frameworks](https://github.com/pulumi/pulumi/issues/2287)
+
+### Q4 (October-December 2019)
+- [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
+- [ ] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
 
 ### Backlog
 - [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
@@ -65,6 +79,5 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - Support .NET and Java
 - High level libraries (like `awsx`) for Azure and GCP
 - Lifecycle hooks and enhanced workflow integration
-- Enterprise on-premise installer
 - Overhaul `cloud` for true cross-cloud infrastructure definition
-- Pulumi 1.0
+- Native Pulumi providers for AWS/Azure/GCP
