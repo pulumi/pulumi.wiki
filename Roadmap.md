@@ -66,6 +66,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 ### M27 (September 2019)
 - [ ] Pulumi 1.0
 - [ ] Gated Deployments
+- [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
 
 ### Q4 (October-December 2019)
 - [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
@@ -73,7 +74,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [ ] Pulumi 1.1
 
 ### Backlog
-- [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
+
 - [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 - [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
 - Complete support for Go
