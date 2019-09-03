@@ -59,9 +59,9 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [Cloud-backed secrets (AWS KMS, Azyre KeyVault, Google Cloud KMS, HashiCorp Vault)](https://github.com/pulumi/pulumi/pull/2994)
 
 ### M26 (August 2019)
-- [x] Synchronous `.get`
-- [ ] Python SDK partiy
-- [ ] Improved API docs
+- [x] Synchronous `.getXYZ` methods
+- [x] Python SDK partiy
+- [x] Improved API docs
 
 ### M27 (September 2019)
 - [ ] Pulumi 1.0
@@ -81,6 +81,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - Complete support for Go
 - Support .NET and Java
 - High level libraries (like `awsx`) for Azure and GCP
+- High level libraries (like `awsx`) for Python
 - Lifecycle hooks and enhanced workflow integration
 - Overhaul `cloud` for true cross-cloud infrastructure definition
 - Native Pulumi providers for AWS/Azure/GCP
