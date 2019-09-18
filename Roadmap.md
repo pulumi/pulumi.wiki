@@ -64,7 +64,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] Improved API docs
 
 ### M27 (September 2019)
-- [ ] Pulumi 1.0
+- [x] Pulumi 1.0
 - [ ] Gated Deployments
 - [ ] [Richer configuration values](https://github.com/pulumi/pulumi/issues/2306)
 - [ ] [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
