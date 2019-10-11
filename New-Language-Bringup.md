@@ -10,4 +10,4 @@ To bring up a new language for Pulumi - the following is required:
 - [P1] Langauge docs in https://www.pulumi.com/docs/index.html
 - [P2] All langchoose items in docs support the new language - in particular everything in https://www.pulumi.com/docs/intro/concepts/programming-model/.
 - [P2] Templates added to https://github.com/pulumi/templates.
-- [P3] Add support for the new language to `tf2pulumi`
+- [P3] Add support for the new language to [`tf2pulumi`](https://github.com/pulumi/tf2pulumi)
