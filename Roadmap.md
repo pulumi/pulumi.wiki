@@ -65,23 +65,27 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 
 ### M27 (September 2019)
 - [x] Pulumi 1.0
-- [ ] Gated Deployments
+- [x] [Transformations](https://github.com/pulumi/pulumi/pull/3174)
+
+### M28 (October 2019)
 - [ ] [Richer configuration values](https://github.com/pulumi/pulumi/issues/2306)
 - [ ] [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
 
-### Q4 (October-December 2019)
+### M29 (November 2019)
 - [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
 - [ ] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
-- [ ] Pulumi 1.1
+
+### M30 (December 2019)
+- [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
+- [ ] .NET Support
+- [ ] Gated Deployments
 
 ### Backlog
 
-- [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 - [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
 - Complete support for Go
-- Support .NET and Java
+- Java Support
 - High level libraries (like `awsx`) for Azure and GCP
 - High level libraries (like `awsx`) for Python
-- Lifecycle hooks and enhanced workflow integration
 - Overhaul `cloud` for true cross-cloud infrastructure definition
 - Native Pulumi providers for AWS/Azure/GCP
