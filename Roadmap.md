@@ -68,17 +68,18 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [Transformations](https://github.com/pulumi/pulumi/pull/3174)
 
 ### M28 (October 2019)
-- [ ] [Richer configuration values](https://github.com/pulumi/pulumi/issues/2306)
-- [ ] [Declarative configuration](https://github.com/pulumi/pulumi/issues/1052)
+- [x] [Richer configuration values](https://github.com/pulumi/pulumi/issues/2306)
 
 ### M29 (November 2019)
-- [ ] Introduce `kubernetesx` package for highly-productive Kubernetes development
+- [x] .NET Support
+- [x] Targeted updates (`--target`)
+- [x] Forced replacements (`--replace` and `--target-replace`)
+- [x] Introduce `kubernetesx` package for highly-productive Kubernetes development
 - [ ] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
 
 ### M30 (December 2019)
-- [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
-- [ ] .NET Support
 - [ ] Gated Deployments
+- [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 
 ### Backlog
 
