@@ -75,15 +75,15 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] Targeted updates (`--target`)
 - [x] Forced replacements (`--replace` and `--target-replace`)
 - [x] Introduce `kubernetesx` package for highly-productive Kubernetes development
-- [ ] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
+- [x] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
 
 ### M30 (December 2019)
 - [ ] Gated Deployments
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 
 ### Backlog
-
 - [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
+- [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
 - Complete support for Go
 - Java Support
 - High level libraries (like `awsx`) for Azure and GCP
