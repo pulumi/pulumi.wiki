@@ -78,13 +78,16 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [`pulumi query` for operational query as code](https://github.com/pulumi/pulumi/issues/2601)
 
 ### M30 (December 2019)
-- [ ] Gated Deployments
+- [x] Policy as Code
+- [x] Watch mode
+
+### Q1 2020
+- [ ] Complete support for Go
+- [ ] [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
+- [ ] [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 
 ### Backlog
-- [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
-- [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
-- Complete support for Go
 - Java Support
 - High level libraries (like `awsx`) for Azure and GCP
 - High level libraries (like `awsx`) for Python
