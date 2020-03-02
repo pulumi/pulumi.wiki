@@ -81,9 +81,26 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] Policy as Code
 - [x] Watch mode
 
-### Q1 2020
-- [ ] Complete support for Go
+### M31 (January 2020)
+- [x] Performance improvements
+- [x] Updated Go programming model
+- [x] Generate YAML from Kubernetes provider
+
+### M32 (January 2020)
+- [x] Export specific state file version
+- [ ] Kubernetes support for Go
+
+### M33
 - [ ] [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
+- [ ] [tf2pulumi support for HCL2](https://github.com/pulumi/tf2pulumi/issues/136)
+- [ ] Overhaul of Resource API Docs
+
+M34:
+- [ ] GA of .NET support
+- [ ] GA of Go support
+- [ ] GA of Policy as Code
+
+### Q2 2020
 - [ ] [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
 
