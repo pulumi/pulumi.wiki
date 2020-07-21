@@ -1,6 +1,7 @@
 To bring up a new language for Pulumi - the following is required:
 - [P0] Create a Pulumi SDK that is feature-parity with the `@pulumi/pulumi` SDK in https://github.com/pulumi/pulumi/tree/master/sdk.
 - [P0] Create a language host (e.g. https://github.com/pulumi/pulumi/blob/master/sdk/dotnet/cmd/pulumi-language-dotnet/main.go)
+  - A plugin that serves the [language.proto](https://github.com/pulumi/pulumi/blob/master/sdk/proto/language.proto) gRPC API and invokes programs in the target language
 - [P0] Add codegen support to https://github.com/pulumi/pulumi/tree/master/pkg/codegen
     - NOTE: includes doc generation
 - [P0] Wire codegen for the new language into `tfgen` https://github.com/pulumi/pulumi-terraform-bridge/tree/master/pkg/tfgen
