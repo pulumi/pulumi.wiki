@@ -90,25 +90,53 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] Export specific state file version
 - [x] Kubernetes support for Go
 
-### M33
+### M33 (February 2020)
 - [x] Overhaul of Resource API Docs
 
-M34:
+### April 2020
+- [x] Pulumi 2.0
 - [x] GA of .NET support
 - [x] GA of Go support
 - [x] GA of Policy as Code
+- [x] New providers for GitHub, MongoDB
 
-M35:
-- [ ] [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
-- [ ] [tf2pulumi support for HCL2](https://github.com/pulumi/tf2pulumi/issues/136)
+### May 2020
+- [x] [tf2pulumi support for Python](https://github.com/pulumi/tf2pulumi/issues/98)
+- [x] [tf2pulumi support for HCL2](https://github.com/pulumi/tf2pulumi/issues/136)
+- [x] Improved CLI performance
+- [x] New provider for Auth0
 
-### Q2 2020
+### June 2020
+- [x] Improved Pulumi Docker Images
+- [x] Spinnaker Integration
+- [x] New provider for Azure DevOps
+
+### July 2020
+- [x] Kustomize Support
+
+### August 2020
+- [x] Change Secrets Provider
+- [x] New Pulumi Kubernetes Operator
+- [x] Strongly-typed CRDs for Kubernetes
+- [x] Convert Kubernetes YAML to Pulumi
+- [x] OPA support for Pulumi CrossGuard
+- [ ] Python Tooling Improvements
+- [ ] [`pulumi import` command](https://github.com/pulumi/pulumi/issues/1635)
+- [ ] Pulumi GitLab App
+
+### Q3 2020
+- [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/2522)
 - [ ] [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
+- [ ] [Runtime API](https://github.com/pulumi/pulumi/issues/3901)
+
+### Q4 2020
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
+- [ ] Improved Previews (https://github.com/pulumi/pulumi/issues/4992 and https://github.com/pulumi/pulumi/issues/2318)
+- [ ] [Debugging](https://github.com/pulumi/pulumi/issues/1372)
 
 ### Backlog
+- Native Pulumi providers for AWS/Azure/GCP
 - Java Support
 - High level libraries (like `awsx`) for Azure and GCP
 - High level libraries (like `awsx`) for Python
 - Overhaul `cloud` for true cross-cloud infrastructure definition
-- Native Pulumi providers for AWS/Azure/GCP
