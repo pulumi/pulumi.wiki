@@ -120,14 +120,16 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] Strongly-typed CRDs for Kubernetes
 - [x] Convert Kubernetes YAML to Pulumi
 - [x] OPA support for Pulumi CrossGuard
-- [ ] Python Tooling Improvements
-- [ ] [`pulumi import` command](https://github.com/pulumi/pulumi/issues/1635)
-- [ ] Pulumi GitLab App
 
-### Q3 2020
+### September 2020
+- [x] Python Tooling Improvements
+- [ ] [`pulumi import` command](https://github.com/pulumi/pulumi/issues/1635)
+- [x] Pulumi GitLab App
 - [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/2522)
+
+### October 2020
 - [ ] [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
-- [ ] [Runtime API](https://github.com/pulumi/pulumi/issues/3901)
+- [ ] [Automation API](https://github.com/pulumi/pulumi/issues/3901)
 
 ### Q4 2020
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
@@ -136,7 +138,10 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 
 ### Backlog
 - Native Pulumi providers for AWS/Azure/GCP
-- Java Support
+- [Java Support](https://github.com/pulumi/pulumi/issues/1539)
+- [Ruby Support](https://github.com/pulumi/pulumi/issues/132)
+- [PowerShell Support](https://github.com/pulumi/pulumi/issues/3473)
 - High level libraries (like `awsx`) for Azure and GCP
-- High level libraries (like `awsx`) for Python
+- [High level libraries (like `awsx`) for Python, Go, .NET](https://github.com/pulumi/pulumi-awsx/issues/308)
 - Overhaul `cloud` for true cross-cloud infrastructure definition
+- [Hierarchical Config](https://github.com/pulumi/pulumi/issues/2307)
