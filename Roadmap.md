@@ -123,16 +123,16 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 
 ### September 2020
 - [x] Python Tooling Improvements
-- [ ] [`pulumi import` command](https://github.com/pulumi/pulumi/issues/1635)
 - [x] Pulumi GitLab App
 
 ### October 2020
-- [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/2522)
+- [ ] [`pulumi import` command](https://github.com/pulumi/pulumi/issues/1635)
 - [ ] [Automation API](https://github.com/pulumi/pulumi/issues/3901)
 - [ ] EKS package in all languages
 
 ### November 2020
 - [ ] [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
+- [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/2522)
 
 ### Q4 2020
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
