@@ -2,7 +2,7 @@ The Pulumi project shares an overall roadmap that is tracked across projects via
 
 The next few milestones are generally well-understood, with future areas of investment not (yet) assigned a concrete timeframe.  Feedback on roadmap items is warmly encouraged - via either :thumbsup: on roadmap issues or via additional details/use-cases that should be considered in prioritizing investments.  Contributions of PRs to address future roadmap items is even more warmly encouraged!
 
-All Pulumi projects version using Semantic Versioning.  All projects are currently pre-1.0.  The engine, CLI, service, and AWS/Azure/Kubernetes/GCP providers are all working toward a "1.0" release and are stable and used in production by many organizations.
+All Pulumi projects version using Semantic Versioning.  Breaking changes may occur between major versions, but will not in general occur between minor versions (except in rare cases which will be called out in CHANGELOGs). In general, the core Pulumi CLI and SDKs releases a minor version every 2 weeks, and providers and other packages release minor versions when meaningful changes are made.
 
 For questions on the roadmap overall or on individual roadmap items or issues - please reach out on the issues or in the [Pulumi Community Slack](https://slack.pulumi.io/).
 
