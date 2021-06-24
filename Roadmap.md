@@ -124,27 +124,59 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 ### September 2020
 - [x] Python Tooling Improvements
 - [x] Pulumi GitLab App
+- [x] [Native Azure Provider](https://www.pulumi.com/blog/announcing-nextgen-azure-provider/)
 
 ### October 2020
-- [ ] [`pulumi import` command](https://github.com/pulumi/pulumi/issues/1635)
-- [ ] [Automation API](https://github.com/pulumi/pulumi/issues/3901)
-- [ ] EKS package in all languages
+- [x] [Automation API](https://www.pulumi.com/blog/automation-api/)
+- [x] Improved Previews (https://www.pulumi.com/blog/improved-preview-experience/)
 
 ### November 2020
-- [ ] [Multi-language interop](https://github.com/pulumi/pulumi/issues/2430)
-- [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/2522)
+- [x] [`pulumi interop`](https://www.pulumi.com/blog/pulumi-import-generate-iac-for-existing-cloud-resources/)
 
-### Q4 2020
+### December 2020
+- [x] [Cross-language enum support](https://www.pulumi.com/blog/announcing-enum-support/)
+- [x] [CI/CD Integration Assistant](https://www.pulumi.com/blog/infrastructure-ci-cd-with-github-actions-and-pulumi/)
+
+### January 2021
+- [x] [EKS package in all languages](https://www.pulumi.com/blog/create-eks-clusters-in-your-favorite-language/)
+- [x] [SOC 2 certification for the Pulumi Service](https://www.pulumi.com/blog/pulumis-soc-2-milestone/) 
+
+### February 2021
+- [x] [Automation API for Python](https://www.pulumi.com/blog/automation-api-python/)
+
+### March 2021
+- [x] [Pulumi GitHub Action v2](https://www.pulumi.com/blog/supercharging-our-github-action-with-the-pulumi-automation-api/)
+- [x] [Automation API for .NET](https://www.pulumi.com/blog/automation-api-dotnet/)
+- [x] [SAML SSO and SCIM support in Pulumi Service](https://www.pulumi.com/blog/easily-bring-your-team-to-pulumi/)
+- [x] [Default sensitive values to secrets](https://www.pulumi.com/blog/keep-your-secrets-secure-by-default/)
+- [x] [Self-managed backend locking support](https://github.com/pulumi/pulumi/pull/2697)
+
+### April 2021
+- [x] [Pulumi 3.0](https://www.pulumi.com/blog/pulumi-3-0/)
+- [x] [Native Google Cloud Provider Preview](https://www.pulumi.com/blog/pulumiup-google-native-provider/)
+- [x] [Native Azure Provider GA](https://www.pulumi.com/blog/pulumiup-native-providers/)
+- [x] [Automation API GA](https://www.pulumi.com/blog/pulumiup-automation-api-ga/)
+- [x] [Pulumi Packages](https://www.pulumi.com/blog/pulumiup-pulumi-packages-multi-language-components/)
+
+### Q2 2021
+- [ ] Pulumi Self-Hosted support for Azure and Minio
+
+### Q3 2021
+- [ ] [Constrain to Preview](https://github.com/pulumi/pulumi/issues/2318)
+- [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/4605)
+- [ ] [Helm `Release` resource](https://github.com/pulumi/pulumi-kubernetes/issues/1092)
+
+### Q4 2021
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
-- [ ] Improved Previews (https://github.com/pulumi/pulumi/issues/4992 and https://github.com/pulumi/pulumi/issues/2318)
-- [ ] [Debugging](https://github.com/pulumi/pulumi/issues/1372)
 
 ### Backlog
-- Native Pulumi providers for AWS/Azure/GCP
 - [Java Support](https://github.com/pulumi/pulumi/issues/1539)
 - [Ruby Support](https://github.com/pulumi/pulumi/issues/132)
 - [PowerShell Support](https://github.com/pulumi/pulumi/issues/3473)
+- [Debugging](https://github.com/pulumi/pulumi/issues/1372)
 - High level libraries (like `awsx`) for Azure and GCP
-- [High level libraries (like `awsx`) for Python, Go, .NET](https://github.com/pulumi/pulumi-awsx/issues/308)
+- [`awsx` for Python, Go, .NET](https://github.com/pulumi/pulumi-awsx/issues/308)
 - Overhaul `cloud` for true cross-cloud infrastructure definition
 - [Hierarchical Config](https://github.com/pulumi/pulumi/issues/2307)
+- [Manage nested stacks](https://github.com/pulumi/pulumi/issues/2209)
+- [Default provider configuration](https://github.com/pulumi/pulumi/issues/2059)
