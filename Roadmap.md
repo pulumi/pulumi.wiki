@@ -131,7 +131,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] Improved Previews (https://www.pulumi.com/blog/improved-preview-experience/)
 
 ### November 2020
-- [x] [`pulumi interop`](https://www.pulumi.com/blog/pulumi-import-generate-iac-for-existing-cloud-resources/)
+- [x] [`pulumi import`](https://www.pulumi.com/blog/pulumi-import-generate-iac-for-existing-cloud-resources/)
 
 ### December 2020
 - [x] [Cross-language enum support](https://www.pulumi.com/blog/announcing-enum-support/)
