@@ -158,13 +158,19 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [x] [Automation API GA](https://www.pulumi.com/blog/pulumiup-automation-api-ga/)
 - [x] [Pulumi Packages](https://www.pulumi.com/blog/pulumiup-pulumi-packages-multi-language-components/)
 
-### Q2 2021
-- [ ] Pulumi Self-Hosted support for Azure and Minio
+### May 2021
+- [x] Pulumi Self-Hosted support for Azure and Minio
 
-### Q3 2021
+### June 2021
+- [x] [Consumption-based pricing for Pulumi Team and Pulumi Enterprise](https://www.pulumi.com/blog/announcing-new-usage-based-pricing-for-your-whole-team/)
+
+### July 2021
+- [x] [`replaceOnChanges` Resource Option](https://www.pulumi.com/docs/intro/concepts/resources/#replaceonchanges)
+
+### August 2021
+- [ ] [Helm `Release` resource](https://github.com/pulumi/pulumi-kubernetes/issues/1092)
 - [ ] [Constrain to Preview](https://github.com/pulumi/pulumi/issues/2318)
 - [ ] [Self-managed backend improvements](https://github.com/pulumi/pulumi/issues/4605)
-- [ ] [Helm `Release` resource](https://github.com/pulumi/pulumi-kubernetes/issues/1092)
 
 ### Q4 2021
 - [ ] [Custom update and delete hooks (e.g. provisioners)](https://github.com/pulumi/pulumi/issues/1691)
