@@ -173,6 +173,7 @@ For questions on the roadmap overall or on individual roadmap items or issues - 
 - [Java Support](https://github.com/pulumi/pulumi/issues/1539)
 - [Ruby Support](https://github.com/pulumi/pulumi/issues/132)
 - [PowerShell Support](https://github.com/pulumi/pulumi/issues/3473)
+- [Service account tokens for the Pulumi Service](https://github.com/pulumi/pulumi/issues/2742)
 - [Debugging](https://github.com/pulumi/pulumi/issues/1372)
 - High level libraries (like `awsx`) for Azure and GCP
 - [`awsx` for Python, Go, .NET](https://github.com/pulumi/pulumi-awsx/issues/308)
