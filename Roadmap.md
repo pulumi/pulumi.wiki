@@ -1,3 +1,5 @@
+# NOTE: Check out the official [Pulumi Roadmap Board](https://github.com/orgs/pulumi/projects/44).  This page has been replaced with that board going forward.
+
 The Pulumi project shares an overall roadmap that is tracked across projects via milestone tags on issues in each `pulumi` repository.
 
 The next few milestones are generally well-understood, with future areas of investment not (yet) assigned a concrete timeframe.  Feedback on roadmap items is warmly encouraged - via either :thumbsup: on roadmap issues or via additional details/use-cases that should be considered in prioritizing investments.  Contributions of PRs to address future roadmap items is even more warmly encouraged!
